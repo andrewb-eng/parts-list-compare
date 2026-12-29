@@ -71,6 +71,6 @@ The files give different part numbers for the same six resistors. This can be on
 - It can name rows as lost that do not belong in the import, such as lines crossed out in the customer's list. When I compare the 61 single Apollo lists with the joined file `out/sent.csv`, it names 385 rows as lost although none is missing, and 180 of them are crossed out.
 - If both files are in one system that has a compare button, use that.
 
-## How it was made
+## Sources
 
-AI coding agents wrote the code under my direction. The Apollo lists come from the [Virtual AGC project](apollo/SOURCE.md) (CC0 1.0), the rover lists from [NASA JPL's open-source rover](rover/SOURCE.md) (Apache License 2.0).
+The Apollo lists come from the [Virtual AGC project](apollo/SOURCE.md) (CC0 1.0), the rover lists from [NASA JPL's open-source rover](rover/SOURCE.md) (Apache License 2.0).
