@@ -1,6 +1,6 @@
 # Compare a customer's parts list with your import file
 
-This tool shows which rows of a customer's parts list were lost, added or changed in your import file, before you import it into ION, First Resonance's manufacturing software.
+This tool shows which rows of a customer's parts list were lost, added or changed in your import file, before you import it into ION.
 
 ## A request for nine rows
 
